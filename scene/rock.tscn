@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://8fpgia32fv8s"]
+
+[ext_resource type="Texture2D" uid="uid://bd46s83ph5srj" path="res://assets/Hana Caraka - Dungeon & Mining [sample]/Ore n Gems/Ores/stone.png" id="1_05agg"]
+[ext_resource type="Script" uid="uid://b8tghi18fy2ny" path="res://scripts/rock.gd" id="1_o08jy"]
+[ext_resource type="Resource" uid="uid://dw08fued7bgur" path="res://rockdata/rocks/iron.tres" id="2_t7a0u"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8o6yl"]
+atlas = ExtResource("1_05agg")
+region = Rect2(32.0179, 0.8472557, 16.092815, 16.092812)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_wlb43"]
+radius = 13.0
+
+[node name="rock" type="StaticBody2D" unique_id=650052697]
+script = ExtResource("1_o08jy")
+data = ExtResource("2_t7a0u")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=583829002]
+position = Vector2(22.666668, 15.375)
+scale = Vector2(1.8333334, 1.703125)
+texture = SubResource("AtlasTexture_8o6yl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=566131250]
+position = Vector2(23, 16)
+shape = SubResource("CircleShape2D_wlb43")

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="rockdata" format=3 uid="uid://dw08fued7bgur"]
+
+[ext_resource type="Script" uid="uid://d05luvtsauupu" path="res://scripts/rockdata.gd" id="1_n8dhk"]
+[ext_resource type="Texture2D" uid="uid://dk2ahdrauon1i" path="res://assets/Hana Caraka - Dungeon & Mining [sample]/Ore n Gems/Ores/iron.png" id="2_718br"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_718br"]
+atlas = ExtResource("2_718br")
+region = Rect2(31.60265, 0.6018753, 16.789978, 16.063898)
+
+[resource]
+script = ExtResource("1_n8dhk")
+texture = SubResource("AtlasTexture_718br")
+max_health = 5
+rarity = 35
+min_depth = 3
+metadata/_custom_type_script = "uid://d05luvtsauupu"

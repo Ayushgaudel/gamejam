@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="oredata" format=3 uid="uid://ck577yiopty3c"]
+
+[ext_resource type="Script" uid="uid://fbk45jjo75x7" path="res://rockdata/ore_data.gd" id="1_xlv5s"]
+[ext_resource type="Texture2D" uid="uid://bd46s83ph5srj" path="res://assets/Hana Caraka - Dungeon & Mining [sample]/Ore n Gems/Ores/stone.png" id="2_8m566"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kyn6v"]
+atlas = ExtResource("2_8m566")
+region = Rect2(0, 0, 16.210884, 16.080359)
+
+[resource]
+script = ExtResource("1_xlv5s")
+name = "stone_ore"
+texture = SubResource("AtlasTexture_kyn6v")
+value = 15
+metadata/_custom_type_script = "uid://fbk45jjo75x7"
