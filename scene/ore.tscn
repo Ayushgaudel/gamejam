@@ -5,10 +5,10 @@
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_wlb43"]
 atlas = ExtResource("1_lmo6b")
-region = Rect2(0.72938156, 17.505157, 14.120874, 13.4454)
+region = Rect2(1.4170876, 17.963627, 14.120874, 13.4454)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_8o6yl"]
-radius = 5.0
+radius = 10.049875
 
 [node name="ore" type="Area2D" unique_id=1190258886]
 script = ExtResource("1_mmjia")
@@ -17,5 +17,6 @@ script = ExtResource("1_mmjia")
 texture = SubResource("AtlasTexture_wlb43")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=35502112]
-position = Vector2(1, 1)
 shape = SubResource("CircleShape2D_8o6yl")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,4 +1,5 @@
 extends CharacterBody2D
+class_name player 
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 @onready var hitarea: Area2D = $hitarea
 @onready var mining_timer: Timer = $MiningTimer
@@ -125,3 +126,7 @@ func get_most_overlapping_rock() -> rock:
 			best_distance = distance
 			best_rock = rock
 	return best_rock
+
+
+func add_ore(data: oredata) -> bool:
+	return true

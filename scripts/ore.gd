@@ -6,3 +6,9 @@ var ore_data: oredata
 func _ready() -> void:
 	if ore_data:
 		sprite_2d.texture = ore_data.texture
+
+
+func _on_body_entered(body: Node2D) -> void:
+	if body is player:
+		if body.add_ore(ore_data):
+			queue_free()

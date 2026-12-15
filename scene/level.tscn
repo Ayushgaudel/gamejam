@@ -6,9 +6,6 @@
 
 [node name="level" type="Node" unique_id=1750429992]
 
-[node name="player" parent="." unique_id=1890396291 instance=ExtResource("1_s4405")]
-position = Vector2(22, 32)
-
 [node name="rock container" type="Node2D" parent="." unique_id=1985537033]
 
 [node name="rock" parent="rock container" unique_id=650052697 instance=ExtResource("2_36wlx")]
@@ -28,3 +25,6 @@ position = Vector2(115, 52)
 position = Vector2(151, 42)
 
 [node name="ore container" type="Node2D" parent="." unique_id=372435490]
+
+[node name="player" parent="." unique_id=1890396291 instance=ExtResource("1_s4405")]
+position = Vector2(22, 32)
