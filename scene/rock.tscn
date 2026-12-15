@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://bd46s83ph5srj" path="res://assets/Hana Caraka - Dungeon & Mining [sample]/Ore n Gems/Ores/stone.png" id="1_05agg"]
 [ext_resource type="Script" uid="uid://b8tghi18fy2ny" path="res://scripts/rock.gd" id="1_o08jy"]
 [ext_resource type="Resource" uid="uid://dw08fued7bgur" path="res://rockdata/rocks/iron.tres" id="2_t7a0u"]
+[ext_resource type="AudioStream" uid="uid://na1gg0enhf4" path="res://assets/audio/rock break-[AudioTrimmer.com].mp3" id="4_p4xor"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_8o6yl"]
 atlas = ExtResource("1_05agg")
@@ -23,3 +24,6 @@ texture = SubResource("AtlasTexture_8o6yl")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=566131250]
 position = Vector2(23, 16)
 shape = SubResource("CircleShape2D_wlb43")
+
+[node name="rock break" type="AudioStreamPlayer2D" parent="." unique_id=1825764574]
+stream = ExtResource("4_p4xor")

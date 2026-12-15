@@ -3,6 +3,7 @@ class_name player
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 @onready var hitarea: Area2D = $hitarea
 @onready var mining_timer: Timer = $MiningTimer
+@onready var pickaxe_hit: AudioStreamPlayer2D = $"pickaxe hit"
 
 
 const speed = 100.0
@@ -21,6 +22,7 @@ func _ready() -> void:
 
 func _physics_process(_delta: float) -> void:
 	if Input.is_action_pressed("use_pickaxe") and mining_timer.is_stopped():
+		
 		use_pickaxe()
 	if is_mining:
 		velocity = Vector2.ZERO
@@ -100,6 +102,7 @@ func _on_animated_sprite_2d_animation_finished() -> void:
 		if detected_rocks.size() > 0:
 			var rock_to_hit =  get_most_overlapping_rock() 
 			rock_to_hit.take_damage(pickaxe_strength)
+			pickaxe_hit.play()
 			
 	
 	
@@ -109,6 +112,7 @@ func _on_animated_sprite_2d_animation_finished() -> void:
 
 func _on_hitarea_body_entered(body: Node2D) -> void:
 	if body is rock:
+		
 		detected_rocks.append(body)
 		
 		
