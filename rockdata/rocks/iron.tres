@@ -1,14 +1,14 @@
 [gd_resource type="Resource" script_class="rockdata" format=3 uid="uid://dw08fued7bgur"]
 
-[ext_resource type="Script" uid="uid://d05luvtsauupu" path="res://scripts/rockdata.gd" id="1_n8dhk"]
-[ext_resource type="Texture2D" uid="uid://dk2ahdrauon1i" path="res://assets/Hana Caraka - Dungeon & Mining [sample]/Ore n Gems/Ores/iron.png" id="2_718br"]
+[ext_resource type="Script" uid="uid://d05luvtsauupu" path="res://scripts/rockdata.gd" id="2_0hicj"]
+[ext_resource type="Texture2D" uid="uid://dk2ahdrauon1i" path="res://assets/Hana Caraka - Dungeon & Mining [sample]/Ore n Gems/Ores/iron.png" id="3_xngh3"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_718br"]
-atlas = ExtResource("2_718br")
+atlas = ExtResource("3_xngh3")
 region = Rect2(31.60265, 0.6018753, 16.789978, 16.063898)
 
 [resource]
-script = ExtResource("1_n8dhk")
+script = ExtResource("2_0hicj")
 texture = SubResource("AtlasTexture_718br")
 max_health = 5
 rarity = 35
