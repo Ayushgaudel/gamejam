@@ -373,4 +373,9 @@ position = Vector2(17, 2)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="hitarea" unique_id=861778947]
 shape = SubResource("RectangleShape2D_wlb43")
 
+[node name="MiningTimer" type="Timer" parent="." unique_id=373456590]
+wait_time = 0.2
+one_shot = true
+
 [connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]
+[connection signal="body_entered" from="hitarea" to="." method="_on_hitarea_body_entered"]

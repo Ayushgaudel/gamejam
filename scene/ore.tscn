@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://fjk2r3pe2k58"]
+
+[ext_resource type="Texture2D" uid="uid://bd46s83ph5srj" path="res://assets/Hana Caraka - Dungeon & Mining [sample]/Ore n Gems/Ores/stone.png" id="1_lmo6b"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wlb43"]
+atlas = ExtResource("1_lmo6b")
+region = Rect2(0.72938156, 17.505157, 14.120874, 13.4454)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8o6yl"]
+radius = 5.0
+
+[node name="ore" type="Area2D" unique_id=1190258886]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=621083239]
+texture = SubResource("AtlasTexture_wlb43")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=35502112]
+position = Vector2(1, 1)
+shape = SubResource("CircleShape2D_8o6yl")
