@@ -12,7 +12,7 @@ const FLASH_COLOR := Color(0.736, 0.0, 0.338, 1.0)
 
 @onready var sprite_2d: Sprite2D = $Sprite2D
 
-
+ 
 
 func _ready() -> void:
 	health = data.max_health

@@ -1,7 +1,6 @@
 [gd_resource type="Resource" script_class="rockdata" format=3 uid="uid://btfpd8p5qo6f3"]
 
 [ext_resource type="Script" uid="uid://d05luvtsauupu" path="res://scripts/rockdata.gd" id="1_4rr3b"]
-[ext_resource type="Resource" uid="uid://ck577yiopty3c" path="res://rockdata/ores/stone_ore.tres" id="1_efja5"]
 [ext_resource type="Script" uid="uid://fbk45jjo75x7" path="res://rockdata/ore_data.gd" id="1_ni3ha"]
 [ext_resource type="Texture2D" uid="uid://bd46s83ph5srj" path="res://assets/Hana Caraka - Dungeon & Mining [sample]/Ore n Gems/Ores/stone.png" id="2_efja5"]
 
@@ -15,5 +14,5 @@ texture = SubResource("AtlasTexture_axh7o")
 max_health = 1
 rarity = 60
 min_depth = 1
-ore_resources = Array[ExtResource("1_ni3ha")]([ExtResource("1_efja5")])
+ore_resources = Array[ExtResource("1_ni3ha")]([null])
 metadata/_custom_type_script = "uid://d05luvtsauupu"
