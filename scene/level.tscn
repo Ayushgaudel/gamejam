@@ -1,28 +1,33 @@
 [gd_scene format=3 uid="uid://cefbl5akk3se7"]
 
+[ext_resource type="PackedScene" uid="uid://bspmhph0d0c1i" path="res://scene/stage/maps.tscn" id="1_7g0b6"]
 [ext_resource type="PackedScene" uid="uid://b3brmi1itro86" path="res://scene/player.tscn" id="1_s4405"]
+[ext_resource type="Script" uid="uid://eeny312vm42i" path="res://scripts/level.gd" id="1_ukt71"]
 [ext_resource type="PackedScene" uid="uid://8fpgia32fv8s" path="res://scene/rock.tscn" id="2_36wlx"]
 [ext_resource type="Resource" uid="uid://btfpd8p5qo6f3" path="res://rockdata/rocks/stone.tres" id="3_dmi07"]
 
 [node name="level" type="Node" unique_id=1750429992]
+script = ExtResource("1_ukt71")
+
+[node name="maps" parent="." unique_id=1907986821 instance=ExtResource("1_7g0b6")]
 
 [node name="rock container" type="Node2D" parent="." unique_id=1985537033]
 
 [node name="rock" parent="rock container" unique_id=650052697 instance=ExtResource("2_36wlx")]
-position = Vector2(235, 20)
+position = Vector2(241, 192)
 data = ExtResource("3_dmi07")
 
 [node name="rock2" parent="rock container" unique_id=1051047475 instance=ExtResource("2_36wlx")]
-position = Vector2(249, 144)
+position = Vector2(115, 180)
 
 [node name="rock3" parent="rock container" unique_id=1059463413 instance=ExtResource("2_36wlx")]
-position = Vector2(31, 133)
+position = Vector2(71, 115)
 
 [node name="rock4" parent="rock container" unique_id=809034107 instance=ExtResource("2_36wlx")]
-position = Vector2(115, 52)
+position = Vector2(-131, 95)
 
 [node name="rock5" parent="rock container" unique_id=2065875279 instance=ExtResource("2_36wlx")]
-position = Vector2(151, 42)
+position = Vector2(133, 66)
 
 [node name="ore container" type="Node2D" parent="." unique_id=372435490]
 
