@@ -140,4 +140,6 @@ func get_most_overlapping_rock() -> rock:
 
 
 func add_ore(data: oredata) -> bool:
+	Global.iron += 1
+	print("iron: ", Global.iron)
 	return true

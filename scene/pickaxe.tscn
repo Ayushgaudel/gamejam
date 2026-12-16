@@ -15,20 +15,25 @@ atlas = ExtResource("4_ckgoe")
 region = Rect2(31.924694, 17.013527, 16.126068, 14.365866)
 
 [node name="pickaxe" type="Control" unique_id=1779864222]
+custom_minimum_size = Vector2(64, 64)
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_right = -227.0
-offset_bottom = -78.0
+offset_right = 1.0
+offset_bottom = -62.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_o116o")
 
 [node name="sword" type="TextureRect" parent="." unique_id=1822006018]
 layout_mode = 0
-offset_right = 104.0
-offset_bottom = 95.0
+offset_left = -24.0
+offset_top = -22.0
+offset_right = 80.0
+offset_bottom = 73.0
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.5, 0.5)
 texture = ExtResource("2_jjmlk")
 
 [node name="Label" type="Label" parent="sword" unique_id=1737379655]

@@ -1,35 +1,33 @@
 [gd_scene format=3 uid="uid://cicuf7atl5km5"]
 
+[ext_resource type="Script" uid="uid://bx3pvbk1ea30h" path="res://scripts/shop.gd" id="1_phbgv"]
 [ext_resource type="Texture2D" uid="uid://b2b6robmow7a7" path="res://assets/background/background.png" id="1_xaqcm"]
 [ext_resource type="PackedScene" uid="uid://b0ajtgc4ywmdk" path="res://scene/pickaxe.tscn" id="2_4p3p6"]
 
-[node name="shop" type="Control" unique_id=931889511]
+[node name="shop" type="Control" unique_id=931889511 node_paths=PackedStringArray("card_container")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_phbgv")
+sell_card = ExtResource("2_4p3p6")
+card_container = NodePath("HBoxContainer")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=744695879]
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_left = -515.0
+offset_top = -299.0
+offset_right = 885.0
+offset_bottom = 505.0
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.3, 0.3)
 texture = ExtResource("1_xaqcm")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1968263555]
 layout_mode = 0
-offset_left = 1.0
-offset_top = 134.0
-offset_right = 1400.0
-offset_bottom = 582.0
-
-[node name="pickaxe" parent="." unique_id=1779864222 instance=ExtResource("2_4p3p6")]
-layout_mode = 1
-anchors_preset = -1
-anchor_right = 1.225
-anchor_bottom = 1.3100001
-offset_left = 4.0
-offset_top = 4.0
-offset_right = -255.75
-offset_bottom = -126.0
+offset_left = -6.0
+offset_top = 1.0
+offset_right = 342.0
+offset_bottom = 120.0
