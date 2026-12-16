@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://b0ajtgc4ywmdk"]
+
+[ext_resource type="Script" uid="uid://br1ayb5awq85q" path="res://scripts/pickaxe.gd" id="1_o116o"]
+[ext_resource type="Texture2D" uid="uid://4qdb77ehkjwc" path="res://assets/Ninja Adventure - Asset Pack/Items/Equipment/Weapon/Sword.png" id="2_jjmlk"]
+[ext_resource type="FontFile" uid="uid://woohnvlu5b8w" path="res://assets/Ninja Adventure - Asset Pack/Ui/Font/NormalFont.ttf" id="3_1nb6t"]
+[ext_resource type="Texture2D" uid="uid://dk2ahdrauon1i" path="res://assets/Hana Caraka - Dungeon & Mining [sample]/Ore n Gems/Ores/iron.png" id="4_ckgoe"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_wlb43"]
+font = ExtResource("3_1nb6t")
+
+[sub_resource type="Theme" id="Theme_wlb43"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wax55"]
+atlas = ExtResource("4_ckgoe")
+region = Rect2(31.924694, 17.013527, 16.126068, 14.365866)
+
+[node name="pickaxe" type="Control" unique_id=1779864222]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -227.0
+offset_bottom = -78.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_o116o")
+
+[node name="sword" type="TextureRect" parent="." unique_id=1822006018]
+layout_mode = 0
+offset_right = 104.0
+offset_bottom = 95.0
+texture = ExtResource("2_jjmlk")
+
+[node name="Label" type="Label" parent="sword" unique_id=1737379655]
+layout_mode = 0
+offset_left = 26.0
+offset_top = 87.0
+offset_right = 103.0
+offset_bottom = 110.0
+text = "100   "
+label_settings = SubResource("LabelSettings_wlb43")
+
+[node name="TextureRect" type="TextureRect" parent="sword/Label" unique_id=1882746961]
+layout_mode = 0
+offset_left = 32.0
+offset_top = 1.0
+offset_right = 60.0
+offset_bottom = 23.0
+theme = SubResource("Theme_wlb43")
+texture = SubResource("AtlasTexture_wax55")
