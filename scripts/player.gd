@@ -105,9 +105,10 @@ func _on_animated_sprite_2d_animation_finished() -> void:
 		is_mining = false
 		if detected_rocks.size() > 0:
 			var rock_to_hit =  get_most_overlapping_rock() 
-			rock_to_hit.take_damage(pickaxe_strength)
-			pickaxe_hit.play()
-			
+			if rock_to_hit != null:
+				rock_to_hit.take_damage(pickaxe_strength)
+				pickaxe_hit.play()
+		
 	
 	
 	
@@ -137,9 +138,9 @@ func get_most_overlapping_rock() -> rock:
 			best_distance = distance
 			best_rock = rock
 	return best_rock
-
+	
 
 func add_ore(data: oredata) -> bool:
 	Global.iron += 1
-	print("iron: ", Global.iron)
+
 	return true

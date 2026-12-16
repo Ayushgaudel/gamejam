@@ -5,6 +5,18 @@
 [ext_resource type="Script" uid="uid://eeny312vm42i" path="res://scripts/level.gd" id="1_ukt71"]
 [ext_resource type="PackedScene" uid="uid://8fpgia32fv8s" path="res://scene/rock.tscn" id="2_36wlx"]
 [ext_resource type="Resource" uid="uid://btfpd8p5qo6f3" path="res://rockdata/rocks/stone.tres" id="3_dmi07"]
+[ext_resource type="FontFile" uid="uid://woohnvlu5b8w" path="res://assets/Ninja Adventure - Asset Pack/Ui/Font/NormalFont.ttf" id="6_ismto"]
+[ext_resource type="Texture2D" uid="uid://dk2ahdrauon1i" path="res://assets/Hana Caraka - Dungeon & Mining [sample]/Ore n Gems/Ores/iron.png" id="7_bddx0"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ukt71"]
+font = ExtResource("6_ismto")
+font_color = Color(1, 1, 1, 0.5372549)
+outline_size = 8
+outline_color = Color(0, 0, 0, 1)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wlb43"]
+atlas = ExtResource("7_bddx0")
+region = Rect2(-0.41763115, -0.51540995, 48.925262, 33.648117)
 
 [node name="level" type="Node" unique_id=1750429992]
 script = ExtResource("1_ukt71")
@@ -21,3 +33,22 @@ data = ExtResource("3_dmi07")
 
 [node name="player" parent="." unique_id=1890396291 instance=ExtResource("1_s4405")]
 position = Vector2(22, 32)
+
+[node name="iron collected" type="CanvasLayer" parent="." unique_id=740228794]
+offset = Vector2(150, 70)
+transform = Transform2D(1, 0, 0, 1, 150, 70)
+
+[node name="ironlabel" type="Label" parent="iron collected" unique_id=77878295]
+offset_left = -124.0
+offset_top = -69.0
+offset_right = -100.0
+offset_bottom = -47.0
+text = "0"
+label_settings = SubResource("LabelSettings_ukt71")
+
+[node name="Sprite2D" type="Sprite2D" parent="iron collected" unique_id=868893011]
+position = Vector2(-137, -56)
+texture = SubResource("AtlasTexture_wlb43")
+hframes = 3
+vframes = 2
+frame = 5

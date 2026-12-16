@@ -5,6 +5,7 @@ const ROCK_SCENE = preload("res://scene/rock.tscn")
 @onready var rock_container: Node2D = $"rock container"
 @onready var current_maps: Node2D = $maps
 @onready var player: player = $player
+@onready var ironlabel: Label = $"iron collected/ironlabel"
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -48,6 +49,7 @@ func generate_rocks() -> void:
 		rock_container.add_child(rock)
  
 	
-	
+func _process(_delta):
+	ironlabel.text =  str(Global.iron)
 	
 	
