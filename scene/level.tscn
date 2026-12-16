@@ -14,20 +14,8 @@ script = ExtResource("1_ukt71")
 [node name="rock container" type="Node2D" parent="." unique_id=1985537033]
 
 [node name="rock" parent="rock container" unique_id=650052697 instance=ExtResource("2_36wlx")]
-position = Vector2(241, 192)
+position = Vector2(-976, -391)
 data = ExtResource("3_dmi07")
-
-[node name="rock2" parent="rock container" unique_id=1051047475 instance=ExtResource("2_36wlx")]
-position = Vector2(115, 180)
-
-[node name="rock3" parent="rock container" unique_id=1059463413 instance=ExtResource("2_36wlx")]
-position = Vector2(71, 115)
-
-[node name="rock4" parent="rock container" unique_id=809034107 instance=ExtResource("2_36wlx")]
-position = Vector2(-131, 95)
-
-[node name="rock5" parent="rock container" unique_id=2065875279 instance=ExtResource("2_36wlx")]
-position = Vector2(133, 66)
 
 [node name="ore container" type="Node2D" parent="." unique_id=372435490]
 

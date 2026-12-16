@@ -20,6 +20,10 @@ func _ready() -> void:
 	hitarea_offset = hitarea.position 
 	print(hitarea_offset)
 
+
+func reset(pos: Vector2) -> void:
+	position = pos
+
 func _physics_process(_delta: float) -> void:
 	if Input.is_action_pressed("use_pickaxe") and mining_timer.is_stopped():
 		
@@ -119,6 +123,9 @@ func _on_hitarea_body_entered(body: Node2D) -> void:
 		
 		
 func get_most_overlapping_rock() -> rock:
+	detected_rocks = detected_rocks.filter(func(r): return is_instance_valid(r))
+	if detected_rocks.is_empty():
+		return null
 	var best_rock = detected_rocks[0]
 	var best_distance = hitarea.global_position.distance_to(best_rock.global_position)
 		

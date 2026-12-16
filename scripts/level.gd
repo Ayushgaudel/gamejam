@@ -1,18 +1,29 @@
 extends Node
 const FILL_PERCENTAGE: float = 0.4
+const ROCK_SCENE = preload("res://scene/rock.tscn")
+
 @onready var rock_container: Node2D = $"rock container"
 @onready var current_maps: Node2D = $maps
+@onready var player: player = $player
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	generate_rocks()
+	generate_rocks() 
+	_position_objects()
+
+
+
+func _position_objects() -> void:
+	var player_spawn: Marker2D = current_maps.get_node("playerspawn")
+	player.reset(player_spawn.position)
+
 
 func generate_rocks() -> void:
 	#clear existing rocks
 	for child in rock_container.get_children():
 		child.queue_free()
-	var ground_layer: TileMapLayer = current_maps.get_node("Ground")
-	var props_layer: TileMapLayer = current_maps.get_node("Ground")
+	var ground_layer: TileMapLayer = current_maps.get_node("ground")
+	var props_layer: TileMapLayer = current_maps.get_node("props")
 	var ground_cells := ground_layer.get_used_cells()
 	var available_cells := []
 
@@ -26,5 +37,17 @@ func generate_rocks() -> void:
 			available_cells.append(cell )
 		
 	available_cells.shuffle()	   
-	var num_rocks := available_cells.size() * FILL_PERCENTAGE 
+	var num_rocks := int(available_cells.size() * FILL_PERCENTAGE)
+	
+	for i in range(num_rocks):
+		var cell = available_cells[i]
+		var rock = ROCK_SCENE.instantiate()
+		
+		var local_pos = ground_layer.map_to_local(cell)
+		rock.global_position = local_pos
+		rock_container.add_child(rock)
  
+	
+	
+	
+	
