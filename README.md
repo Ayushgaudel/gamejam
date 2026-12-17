@@ -17,7 +17,10 @@ Disclaimmer: the bot can't collect the iron so you have to collect it manually.
 
 You can buy upto 5 bots which will help you.
 
-
+### SHOP:
+You have to press "E" to open the shop, you can't buy if you don't have enough irons.
+I didn't add pop up like notice when you don't have enough coins, SORRY!! for that
+i would improve that when i add more levels
 
 ### Screenshots:
 <img width="610" height="351" alt="Screenshot 2026-12-17 at 9 50 56 PM" src="https://github.com/user-attachments/assets/533b3ca8-2b01-427b-abe2-72b35e37525a" />
