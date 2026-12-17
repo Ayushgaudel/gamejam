@@ -21,11 +21,22 @@ You can buy upto 5 bots which will help you.
 
 ### Screenshots:
 <img width="610" height="351" alt="Screenshot 2026-12-17 at 9 50 56 PM" src="https://github.com/user-attachments/assets/533b3ca8-2b01-427b-abe2-72b35e37525a" />
-
+This is how the game looks
 
 <img width="599" height="351" alt="Screenshot 2026-12-17 at 9 51 24 PM" src="https://github.com/user-attachments/assets/1152bfe2-c586-4f98-8d21-745195215562" />
 
-
+This are the bots that mine automatically when they are bought
 
 <img width="600" height="349" alt="Screenshot 2026-12-17 at 9 51 12 PM" src="https://github.com/user-attachments/assets/04be598f-45bb-4231-bb5f-5e76ef36fa07" />
+
+This is the shop of this game, here you can just leftclick and buy the bots
+
+
+
+### UPDATES?:
+i would add more levels in the future if this game gets good review
+
+### Inspirations:
+I was bored of making 2d platform games so i made a game that gets better together, now there is not much but in future i would more. Bots mine even if you dont play in the game but the game should not be quit.
+
 
