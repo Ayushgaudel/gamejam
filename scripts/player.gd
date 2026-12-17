@@ -100,7 +100,7 @@ func use_pickaxe() -> void:
 func _on_animated_sprite_2d_animation_finished() -> void:
 	if is_mining:
 		is_mining = false
-		print("swing done, rocks found: ", detected_rocks.size())
+		
 		if detected_rocks.size() > 0:
 			var rock_to_hit =  get_most_overlapping_rock() 
 			if rock_to_hit != null:

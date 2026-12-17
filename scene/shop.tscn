@@ -3,6 +3,16 @@
 [ext_resource type="Script" uid="uid://bx3pvbk1ea30h" path="res://scripts/shop.gd" id="1_phbgv"]
 [ext_resource type="Texture2D" uid="uid://b2b6robmow7a7" path="res://assets/background/background.png" id="1_xaqcm"]
 [ext_resource type="PackedScene" uid="uid://b0ajtgc4ywmdk" path="res://scene/pickaxe.tscn" id="2_4p3p6"]
+[ext_resource type="FontFile" uid="uid://woohnvlu5b8w" path="res://assets/Ninja Adventure - Asset Pack/Ui/Font/NormalFont.ttf" id="4_uyq3k"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_u2b8d"]
+font = ExtResource("4_uyq3k")
+outline_size = 1
+shadow_size = 8
+shadow_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_8o6yl"]
+font = ExtResource("4_uyq3k")
 
 [node name="shop" type="Control" unique_id=931889511 node_paths=PackedStringArray("card_container")]
 layout_mode = 3
@@ -31,3 +41,19 @@ offset_left = -6.0
 offset_top = 1.0
 offset_right = 342.0
 offset_bottom = 120.0
+
+[node name="Label" type="Label" parent="." unique_id=728815076]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+text = "SHOP:"
+label_settings = SubResource("LabelSettings_u2b8d")
+
+[node name="Label2" type="Label" parent="." unique_id=1044853240]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 176.0
+offset_right = 45.0
+offset_bottom = 199.0
+text = "PRESS     E      TO              BACK"
+label_settings = SubResource("LabelSettings_8o6yl")
