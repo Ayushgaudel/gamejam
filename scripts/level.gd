@@ -6,6 +6,7 @@ const ROCK_SCENE = preload("res://scene/rock.tscn")
 @onready var current_maps: Node2D = $maps
 @onready var player: player = $player
 @onready var ironlabel: Label = $"iron collected/ironlabel"
+@onready var shop_layer: CanvasLayer = $"shop layer"
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -52,4 +53,8 @@ func generate_rocks() -> void:
 func _process(_delta):
 	ironlabel.text =  str(Global.iron)
 	
-	
+
+
+func _input(event):
+	if event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_E:
+			$"shop layer/shop".visible = not $"shop layer/shop".visible

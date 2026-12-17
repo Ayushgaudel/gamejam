@@ -4,16 +4,10 @@ var health: int
 var is_broken: bool = false
 const ORE_SCENE := preload("res://scene/ore.tscn")
 const FLASH_COLOR := Color(0.736, 0.0, 0.338, 1.0)   
-
 @onready var rock_break: AudioStreamPlayer2D = $"rock break"
 @onready var collision_shape_2d: CollisionShape2D = $CollisionShape2D
-
 @export var data: rockdata
-
 @onready var sprite_2d: Sprite2D = $Sprite2D
-
- 
-
 func _ready() -> void:
 	health = data.max_health
 	sprite_2d.texture = data.texture
@@ -55,12 +49,6 @@ func _drop_ore() -> void:
 		#random horizontal offset
 		var random_x = randf_range(-15, 15)
 		var target_x = ore.position.x + random_x
-
-  	
-	
-	
- 	
-	
 		#vertical bounce 
 		var tween = ore.create_tween()
 		tween.set_parallel(true) # run tween
@@ -68,8 +56,6 @@ func _drop_ore() -> void:
 		.set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_QUAD)
 		tween.tween_property(ore, "position:y", ore.position.y , 0.3)\
 		.set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_QUAD)#set_delay(0.5)
-
-
 		#HORIZONTAl  movement
 		tween.tween_property(ore, "position:x", target_x,  0.6)\
 		.set_ease(Tween.EASE_OUT).set_trans(Tween.TRANS_QUAD)	

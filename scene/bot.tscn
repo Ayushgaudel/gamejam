@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://w1crc2smy35p"]
 
+[ext_resource type="Script" uid="uid://cu4isgvuagu4j" path="res://scripts/bot.gd" id="1_pujme"]
 [ext_resource type="Texture2D" uid="uid://cx1xvavgos1ik" path="res://assets/Cute_Fantasy_Free/Player/Player.png" id="1_rcsue"]
 [ext_resource type="Texture2D" uid="uid://ddjh8ew82uyt3" path="res://assets/Cute_Fantasy_Free/Player/Player_Actions.png" id="2_pujme"]
 [ext_resource type="AudioStream" uid="uid://cjgvmwbv3nb" path="res://assets/audio/mining sound effect-[AudioTrimmer.com].mp3" id="3_aef4s"]
@@ -353,6 +354,7 @@ size = Vector2(8, 9.5)
 size = Vector2(15.125, 6)
 
 [node name="bot" type="CharacterBody2D" unique_id=1890396291]
+script = ExtResource("1_pujme")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=953477631]
 position = Vector2(4, -2)

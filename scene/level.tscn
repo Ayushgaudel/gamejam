@@ -7,6 +7,7 @@
 [ext_resource type="Resource" uid="uid://btfpd8p5qo6f3" path="res://rockdata/rocks/stone.tres" id="3_dmi07"]
 [ext_resource type="FontFile" uid="uid://woohnvlu5b8w" path="res://assets/Ninja Adventure - Asset Pack/Ui/Font/NormalFont.ttf" id="6_ismto"]
 [ext_resource type="Texture2D" uid="uid://dk2ahdrauon1i" path="res://assets/Hana Caraka - Dungeon & Mining [sample]/Ore n Gems/Ores/iron.png" id="7_bddx0"]
+[ext_resource type="PackedScene" uid="uid://cicuf7atl5km5" path="res://scene/shop.tscn" id="8_u2b8d"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_ukt71"]
 font = ExtResource("6_ismto")
@@ -52,3 +53,8 @@ texture = SubResource("AtlasTexture_wlb43")
 hframes = 3
 vframes = 2
 frame = 5
+
+[node name="shop layer" type="CanvasLayer" parent="." unique_id=2037681522]
+
+[node name="shop" parent="shop layer" unique_id=931889511 instance=ExtResource("8_u2b8d")]
+visible = false

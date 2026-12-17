@@ -13,9 +13,6 @@ var last_direction: Vector2 = Vector2.RIGHT
 var hitarea_offset: Vector2
 var pickaxe_strength: int = 1
 var detected_rocks: Array = [ ]
-
-
- 
 func _ready() -> void:
 	hitarea_offset = hitarea.position 
 	print(hitarea_offset)
@@ -103,6 +100,7 @@ func use_pickaxe() -> void:
 func _on_animated_sprite_2d_animation_finished() -> void:
 	if is_mining:
 		is_mining = false
+		print("swing done, rocks found: ", detected_rocks.size())
 		if detected_rocks.size() > 0:
 			var rock_to_hit =  get_most_overlapping_rock() 
 			if rock_to_hit != null:
@@ -113,7 +111,6 @@ func _on_animated_sprite_2d_animation_finished() -> void:
 	
 	
 	
-
 
 func _on_hitarea_body_entered(body: Node2D) -> void:
 	if body is rock:

@@ -4,4 +4,4 @@ extends Node
 
 
 var has_sword = false
-var iron = 0
+var iron = 1000
