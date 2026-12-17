@@ -357,12 +357,11 @@ size = Vector2(15.125, 6)
 script = ExtResource("1_hjaqi")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=953477631]
-position = Vector2(4, -3)
+position = Vector2(4, -2)
+scale = Vector2(1.2, 1.2)
 sprite_frames = SubResource("SpriteFrames_wlb43")
-animation = &"swing_pickaxe_right"
+animation = &"idle_right"
 autoplay = "idle_down"
-frame = 1
-frame_progress = 1.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1815043237]
 position = Vector2(4, -1)

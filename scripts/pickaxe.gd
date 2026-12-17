@@ -34,6 +34,9 @@ func _input(event) -> void:
 				# Give the sword
 				Global.has_sword = true
 				get_viewport().set_input_as_handled()
+				var bot = load("res://scene/bot.tscn").instantiate()
+				get_tree().current_scene.add_child(bot)
+				bot.global_position = get_tree().current_scene.get_node("player").global_position
 				queue_free()
 			else:
 				print("not enough iron")
