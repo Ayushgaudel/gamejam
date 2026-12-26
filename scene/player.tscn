@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://cx1xvavgos1ik" path="res://assets/Cute_Fantasy_Free/Player/Player.png" id="1_xo3ru"]
 [ext_resource type="Texture2D" uid="uid://ddjh8ew82uyt3" path="res://assets/Cute_Fantasy_Free/Player/Player_Actions.png" id="3_fvtld"]
 [ext_resource type="AudioStream" uid="uid://cjgvmwbv3nb" path="res://assets/audio/mining sound effect-[AudioTrimmer.com].mp3" id="4_ct4mp"]
+[ext_resource type="Script" uid="uid://nes6wmwwuow2" path="res://scene/camera_2d.gd" id="5_oh5ij"]
 [ext_resource type="FontFile" uid="uid://woohnvlu5b8w" path="res://assets/Ninja Adventure - Asset Pack/Ui/Font/NormalFont.ttf" id="5_s4jxa"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_hjaqi"]
@@ -386,6 +387,7 @@ one_shot = true
 stream = ExtResource("4_ct4mp")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=673562269]
+script = ExtResource("5_oh5ij")
 
 [node name="Label" type="Label" parent="Camera2D" unique_id=1482304873]
 offset_left = -175.0

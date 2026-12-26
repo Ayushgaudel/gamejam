@@ -27,3 +27,4 @@ shape = SubResource("CircleShape2D_wlb43")
 
 [node name="rock break" type="AudioStreamPlayer2D" parent="." unique_id=1825764574]
 stream = ExtResource("4_p4xor")
+volume_db = 10.13

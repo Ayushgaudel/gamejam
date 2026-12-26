@@ -8,7 +8,17 @@ const FLASH_COLOR := Color(0.736, 0.0, 0.338, 1.0)
 @onready var collision_shape_2d: CollisionShape2D = $CollisionShape2D
 @export var data: rockdata
 @onready var sprite_2d: Sprite2D = $Sprite2D
+
+
+
+
+
+
+
+
+
 func _ready() -> void:
+
 	health = data.max_health
 	sprite_2d.texture = data.texture
 
@@ -25,9 +35,12 @@ func take_damage(amount: int) -> void:
 
 func _destroy() -> void:
 	visible = false
-	collision_shape_2d.set_deferred("disable", true)
+	collision_shape_2d.set_deferred("disabled", true)
+	get_viewport().get_camera_2d().screen_shake(8, 0.7)
 	rock_break.play()
 	await rock_break.finished 
+
+
 	queue_free()
 
 func _flash() -> void:

@@ -4,6 +4,7 @@ class_name player
 @onready var hitarea: Area2D = $hitarea
 @onready var mining_timer: Timer = $MiningTimer
 @onready var pickaxe_hit: AudioStreamPlayer2D = $"pickaxe hit"
+@onready var camera_2d: Camera2D = $Camera2D
 
 
 const speed = 100.0
@@ -15,7 +16,7 @@ var pickaxe_strength: int = 1
 var detected_rocks: Array = [ ]
 func _ready() -> void:
 	hitarea_offset = hitarea.position 
-	print(hitarea_offset)
+
 
 
 func reset(pos: Vector2) -> void:
@@ -106,7 +107,7 @@ func _on_animated_sprite_2d_animation_finished() -> void:
 			if rock_to_hit != null:
 				rock_to_hit.take_damage(pickaxe_strength)
 				pickaxe_hit.play()
-		
+				$Camera2D.screen_shake(1, 0.4)
 	
 	
 	
@@ -137,7 +138,7 @@ func get_most_overlapping_rock() -> rock:
 	return best_rock
 	
 
-func add_ore(data: oredata) -> bool:
+func add_ore(_data: oredata) -> bool:
 	Global.iron += 1
 
 	return true

@@ -4,9 +4,8 @@ class_name pickaxe
 var hovering: bool
 
 
-
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	if is_mouse_over_sword():
 		hovering = true
 		sword.scale = Vector2(1.2, 1.2)
