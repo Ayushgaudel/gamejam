@@ -41,7 +41,7 @@ I have added a menu where you can check for guides. I have added background musi
 I have added stone breaking effect, and camera shake effect.
 #### Screenshots:
 
-
+![alt text](<Screenshot 2026-12-27 at 12.02.46 PM.png>)
 
 
 but still failed to add more levels because i am a beginner and surely would add more levels in upcoming days after i get good at godot.
