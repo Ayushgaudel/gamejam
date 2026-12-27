@@ -4,6 +4,46 @@
 [ext_resource type="Script" uid="uid://b8tghi18fy2ny" path="res://scripts/rock.gd" id="1_o08jy"]
 [ext_resource type="Resource" uid="uid://dw08fued7bgur" path="res://rockdata/rocks/iron.tres" id="2_t7a0u"]
 [ext_resource type="AudioStream" uid="uid://na1gg0enhf4" path="res://assets/audio/rock break-[AudioTrimmer.com].mp3" id="4_p4xor"]
+[ext_resource type="Texture2D" uid="uid://babicq8tsf43o" path="res://dust_animatedsprite2d/FX052_01.png" id="5_qrwwc"]
+[ext_resource type="Texture2D" uid="uid://dcnjd2haai6n1" path="res://dust_animatedsprite2d/FX052_02.png" id="6_x756o"]
+[ext_resource type="Texture2D" uid="uid://dklm26mjpl760" path="res://dust_animatedsprite2d/FX052_03.png" id="7_gdaml"]
+[ext_resource type="Texture2D" uid="uid://bdb6qrwswrsh0" path="res://dust_animatedsprite2d/FX052_04.png" id="8_turv5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uo4hu"]
+atlas = ExtResource("5_qrwwc")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ow1ly"]
+atlas = ExtResource("6_x756o")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qiboi"]
+atlas = ExtResource("7_gdaml")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w4leh"]
+atlas = ExtResource("8_turv5")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wlb43"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uo4hu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ow1ly")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qiboi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w4leh")
+}],
+"loop": 0,
+"name": &"dust_",
+"speed": 5.0
+}]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_8o6yl"]
 atlas = ExtResource("1_05agg")
@@ -15,6 +55,13 @@ radius = 11.0
 [node name="rock" type="StaticBody2D" unique_id=650052697]
 script = ExtResource("1_o08jy")
 data = ExtResource("2_t7a0u")
+
+[node name="dust" type="AnimatedSprite2D" parent="." unique_id=1234416379]
+visible = false
+position = Vector2(23.25, -1.25)
+scale = Vector2(1.2343749, 1.578125)
+sprite_frames = SubResource("SpriteFrames_wlb43")
+animation = &"dust_"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=583829002]
 position = Vector2(22.666668, 15.375)

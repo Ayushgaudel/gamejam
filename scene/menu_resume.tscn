@@ -1,0 +1,118 @@
+[gd_scene format=3 uid="uid://bniaabxn4nxw"]
+
+[ext_resource type="Script" uid="uid://be41uc3jt4vmu" path="res://scripts/menu_resume.gd" id="1_xtjjm"]
+[ext_resource type="Texture2D" uid="uid://bbe2ufya653gj" path="res://assets/background/NightForest/Image.png" id="2_p2evv"]
+[ext_resource type="FontFile" uid="uid://c11gw2je2kmih" path="res://assets/Ninja Adventure - Asset Pack/Ui/Font/font_regan 2/Regan-8O3r2.otf" id="3_md0tw"]
+[ext_resource type="FontFile" uid="uid://dveg8baayha16" path="res://assets/Ninja Adventure - Asset Pack/Ui/Font/font_regan 2/Regan-YqoVa.ttf" id="4_xfpgs"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_wlb43"]
+texture = ExtResource("2_p2evv")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_su00k"]
+bg_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 30
+corner_radius_top_right = 30
+corner_radius_bottom_right = 30
+corner_radius_bottom_left = 30
+shadow_color = Color(7.578, 7.578, 7.578, 0.6)
+shadow_size = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8hxod"]
+bg_color = Color(0, 0, 0, 1)
+corner_radius_top_right = 15
+shadow_color = Color(1, 1, 1, 0.6)
+shadow_size = 10
+
+[sub_resource type="LabelSettings" id="LabelSettings_wlb43"]
+font = ExtResource("4_xfpgs")
+font_size = 32
+font_color = Color(0, 0, 0, 1)
+
+[node name="menu_resume" type="Control" unique_id=412787264]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -4.0
+offset_top = -4.0
+offset_right = -4.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xtjjm")
+
+[node name="Panel" type="Panel" parent="." unique_id=1744236153]
+layout_mode = 0
+offset_right = 359.0
+offset_bottom = 211.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_wlb43")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=556104435]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -62.0
+offset_top = -31.0
+offset_right = 46.0
+offset_bottom = 41.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="resume" type="Button" parent="VBoxContainer" unique_id=664957894]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("3_md0tw")
+theme_override_styles/normal = SubResource("StyleBoxFlat_su00k")
+text = "resume"
+
+[node name="shop" type="Button" parent="VBoxContainer" unique_id=237951812]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("3_md0tw")
+theme_override_styles/normal = SubResource("StyleBoxFlat_su00k")
+text = "shop
+"
+
+[node name="quit" type="Button" parent="VBoxContainer" unique_id=1950267487]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.0
+theme_override_fonts/font = ExtResource("3_md0tw")
+theme_override_styles/normal = SubResource("StyleBoxFlat_su00k")
+text = "quit
+"
+
+[node name="guide" type="Button" parent="." unique_id=2110808322]
+layout_mode = 0
+offset_left = -13.0
+offset_top = 187.0
+offset_right = 54.0
+offset_bottom = 213.0
+offset_transform_enabled = true
+offset_transform_scale = Vector2(0.5, 0.5)
+theme_override_fonts/font = ExtResource("3_md0tw")
+theme_override_styles/normal = SubResource("StyleBoxFlat_8hxod")
+text = "guide
+"
+
+[node name="miner2_0" type="Label" parent="." unique_id=130595489]
+layout_mode = 0
+offset_left = 76.0
+offset_top = 28.0
+offset_right = 276.0
+offset_bottom = 61.0
+text = "Miner 2.0"
+label_settings = SubResource("LabelSettings_wlb43")
+
+[connection signal="pressed" from="VBoxContainer/resume" to="." method="_on_resume_pressed"]
+[connection signal="pressed" from="VBoxContainer/resume" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/resume" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="VBoxContainer/shop" to="." method="_on_shop_pressed"]
+[connection signal="pressed" from="VBoxContainer/shop" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="VBoxContainer/quit" to="." method="_on_quite_pressed"]
+[connection signal="pressed" from="VBoxContainer/quit" to="." method="_on_button_4_pressed"]
+[connection signal="pressed" from="guide" to="." method="_on_guide_pressed"]
+[connection signal="pressed" from="guide" to="." method="_on_button_3_pressed"]

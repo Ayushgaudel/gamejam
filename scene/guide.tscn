@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://crdga8f0nuutd"]
 
-[ext_resource type="Script" uid="uid://bo5oibj1k42g4" path="res://scripts/control.gd" id="1_rgave"]
+[ext_resource type="Script" uid="uid://bo5oibj1k42g4" path="res://scripts/guide.gd" id="1_rgave"]
 [ext_resource type="Texture2D" uid="uid://dpgs8lcicw01s" path="res://assets/background/NightForest/Reference (2).png" id="2_8hkhl"]
 [ext_resource type="FontFile" uid="uid://c11gw2je2kmih" path="res://assets/Ninja Adventure - Asset Pack/Ui/Font/font_regan 2/Regan-8O3r2.otf" id="3_xp6cl"]
 

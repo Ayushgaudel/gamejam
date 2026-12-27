@@ -9,6 +9,7 @@ const FLASH_COLOR := Color(0.736, 0.0, 0.338, 1.0)
 @export var data: rockdata
 @onready var sprite_2d: Sprite2D = $Sprite2D
 
+@onready var dust: AnimatedSprite2D = $dust
 
 
 
@@ -30,15 +31,21 @@ func take_damage(amount: int) -> void:
 		is_broken = true
 		_drop_ore() 
 		_destroy()
-
+		
 func _destroy() -> void:
-	visible = false
+	sprite_2d.visible = false
+	$dust.visible = true
+	$dust.play("dust_")
+	
+	var fade = create_tween()
+	fade.tween_property($dust, "modulate:a", 0.0, 0.8)
+	
 	collision_shape_2d.set_deferred("disabled", true)
 	get_viewport().get_camera_2d().screen_shake(8, 0.7)
 	rock_break.play()
-	await rock_break.finished 
-
-
+	
+	await get_tree().create_timer(1.0).timeout
+	queue_free()
 	queue_free()
 
 func _flash() -> void:
@@ -73,7 +80,6 @@ func _drop_ore() -> void:
 		 
 		
 		
-	
 	
 	
 	

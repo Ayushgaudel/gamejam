@@ -14,9 +14,13 @@ var last_direction: Vector2 = Vector2.RIGHT
 var hitarea_offset: Vector2
 var pickaxe_strength: int = 1
 var detected_rocks: Array = [ ]
+
+
+
 func _ready() -> void:
 	hitarea_offset = hitarea.position 
-
+	if Global.player_position != Vector2.ZERO:
+		set_deferred("position", Global.player_position)
 
 
 func reset(pos: Vector2) -> void:
@@ -142,3 +146,15 @@ func add_ore(_data: oredata) -> bool:
 	Global.iron += 1
 
 	return true
+	
+	
+
+
+
+func _on_menu_button_pressed() -> void:
+	var layer = CanvasLayer.new()
+	var menu = load("res://scene/menu_resume.tscn").instantiate()
+	menu.process_mode = Node.PROCESS_MODE_ALWAYS
+	layer.add_child(menu)
+	add_child(layer)
+	get_tree().paused = true

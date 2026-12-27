@@ -19,3 +19,6 @@ func _on_quite_pressed() -> void:
 
 func _on_guide_pressed() -> void:
 	get_tree().change_scene_to_file("res://scene/guide.tscn")
+	
+	
+	

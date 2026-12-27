@@ -37,7 +37,14 @@ This is the shop of this game, here you can just leftclick and buy the bots
 
 
 ### UPDATES?:
-i would add more levels in the future if this game gets good review
+I have added a menu where you can check for guides. I have added background music for you guys, i thought you guys got bored without music so i added one. 
+I have added stone breaking effect, and camera shake effect.
+#### Screenshots:
+
+
+
+
+but still failed to add more levels because i am a beginner and surely would add more levels in upcoming days after i get good at godot.
 
 ### Inspirations:
 I was bored of making 2d platform games so i made a game that gets better together, now there is not much but in future i would more. Bots mine even if you dont play in the game but the game should not be quit.
