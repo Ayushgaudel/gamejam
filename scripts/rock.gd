@@ -15,8 +15,6 @@ const FLASH_COLOR := Color(0.736, 0.0, 0.338, 1.0)
 
 
 
-
-
 func _ready() -> void:
 
 	health = data.max_health

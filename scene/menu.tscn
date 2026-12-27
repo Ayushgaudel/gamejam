@@ -1,0 +1,79 @@
+[gd_scene format=3 uid="uid://4m72jvqp8v3b"]
+
+[ext_resource type="FontFile" uid="uid://c11gw2je2kmih" path="res://assets/Ninja Adventure - Asset Pack/Ui/Font/font_regan 2/Regan-8O3r2.otf" id="1_e5g8k"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_su00k"]
+bg_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 30
+corner_radius_top_right = 30
+corner_radius_bottom_right = 30
+corner_radius_bottom_left = 30
+shadow_color = Color(7.578, 7.578, 7.578, 0.6)
+shadow_size = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8hxod"]
+bg_color = Color(0, 0, 0, 1)
+corner_radius_top_right = 15
+shadow_color = Color(1, 1, 1, 0.6)
+shadow_size = 10
+
+[node name="menu" type="Control" unique_id=412787264]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -4.0
+offset_top = -4.0
+offset_right = -4.0
+offset_bottom = -4.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=556104435]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -44.0
+offset_top = -29.5
+offset_right = 44.0
+offset_bottom = 29.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=664957894]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("1_e5g8k")
+theme_override_styles/normal = SubResource("StyleBoxFlat_su00k")
+text = "PLAY"
+
+[node name="Button2" type="Button" parent="VBoxContainer" unique_id=237951812]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_fonts/font = ExtResource("1_e5g8k")
+theme_override_styles/normal = SubResource("StyleBoxFlat_su00k")
+text = "shop
+"
+
+[node name="Button4" type="Button" parent="VBoxContainer" unique_id=1950267487]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.0
+theme_override_fonts/font = ExtResource("1_e5g8k")
+theme_override_styles/normal = SubResource("StyleBoxFlat_su00k")
+text = "quite
+"
+
+[node name="Button3" type="Button" parent="." unique_id=2110808322]
+layout_mode = 0
+offset_left = -2.0
+offset_top = 180.0
+offset_right = 65.0
+offset_bottom = 206.0
+theme_override_fonts/font = ExtResource("1_e5g8k")
+theme_override_styles/normal = SubResource("StyleBoxFlat_8hxod")
+text = "guide
+"
