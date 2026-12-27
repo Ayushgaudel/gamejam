@@ -4,6 +4,8 @@
 [ext_resource type="Texture2D" uid="uid://b2b6robmow7a7" path="res://assets/background/background.png" id="1_xaqcm"]
 [ext_resource type="PackedScene" uid="uid://b0ajtgc4ywmdk" path="res://scene/pickaxe.tscn" id="2_4p3p6"]
 [ext_resource type="FontFile" uid="uid://woohnvlu5b8w" path="res://assets/Ninja Adventure - Asset Pack/Ui/Font/NormalFont.ttf" id="4_uyq3k"]
+[ext_resource type="FontFile" uid="uid://dveg8baayha16" path="res://assets/Ninja Adventure - Asset Pack/Ui/Font/font_regan 2/Regan-YqoVa.ttf" id="5_0wha2"]
+[ext_resource type="FontFile" uid="uid://c11gw2je2kmih" path="res://assets/Ninja Adventure - Asset Pack/Ui/Font/font_regan 2/Regan-8O3r2.otf" id="6_brg4d"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_u2b8d"]
 font = ExtResource("4_uyq3k")
@@ -13,6 +15,17 @@ shadow_color = Color(0, 0, 0, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_8o6yl"]
 font = ExtResource("4_uyq3k")
+font_size = 10
+
+[sub_resource type="LabelSettings" id="LabelSettings_wlb43"]
+font = ExtResource("5_0wha2")
+font_size = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0wha2"]
+bg_color = Color(0.23103338, 4.136838e-05, 0.23574495, 1)
+corner_radius_top_right = 15
+shadow_color = Color(0.6100497, 0.0007501659, 0.6993577, 0.6)
+shadow_size = 8
 
 [node name="shop" type="Control" unique_id=931889511 node_paths=PackedStringArray("card_container")]
 layout_mode = 3
@@ -51,9 +64,32 @@ label_settings = SubResource("LabelSettings_u2b8d")
 
 [node name="Label2" type="Label" parent="." unique_id=1044853240]
 layout_mode = 0
-offset_left = 5.0
-offset_top = 176.0
-offset_right = 45.0
-offset_bottom = 199.0
-text = "PRESS     E      TO              BACK"
+offset_left = 89.0
+offset_top = 182.0
+offset_right = 288.0
+offset_bottom = 205.0
+text = "PRESS     E      TO      ENTER    INTO         GAME"
 label_settings = SubResource("LabelSettings_8o6yl")
+
+[node name="Label3" type="Label" parent="." unique_id=1990991592]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 150.0
+offset_right = 319.0
+offset_bottom = 181.0
+text = "This are auto-mining bots purchase them to 
+mine faster"
+label_settings = SubResource("LabelSettings_wlb43")
+
+[node name="back" type="Button" parent="." unique_id=728336114]
+layout_mode = 0
+offset_left = -3.0
+offset_top = 191.0
+offset_right = 38.0
+offset_bottom = 200.0
+theme_override_fonts/font = ExtResource("6_brg4d")
+theme_override_font_sizes/font_size = 8
+theme_override_styles/normal = SubResource("StyleBoxFlat_0wha2")
+text = "/back"
+
+[connection signal="pressed" from="back" to="." method="_on_back_pressed"]
