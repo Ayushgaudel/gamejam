@@ -1,6 +1,7 @@
 extends Control
 @export var sell_card: PackedScene
 @export var card_container: HBoxContainer
+@onready var back: Button = $back
 
 func _ready() -> void:
 	for i in range(5):
@@ -10,6 +11,11 @@ func _ready() -> void:
 	if Input.is_action_just_pressed("E") and get_tree().paused:
 		get_tree().paused = false
 		get_parent().get_parent().queue_free()
+	if get_parent().name == "shop layer":
+		back.hide()
+
+
+
 
 func _on_back_pressed() -> void:
 	if get_tree().paused:

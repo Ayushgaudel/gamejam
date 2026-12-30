@@ -17,9 +17,6 @@ func _on_shop_pressed() -> void:
 	add_child(shop)
 
 
-
 func _on_guide_pressed() -> void:
-	get_tree().change_scene_to_file("res://scene/guide.tscn")
-	
-	
-	
+	var guide = load("res://scene/guide.tscn").instantiate()
+	add_child(guide)
